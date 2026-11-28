@@ -1,9 +1,13 @@
-
 import httpx
+import pprint
+import random
 
-base_url = "https://dummyjson.com/"
+base_url = "https://dummyjson.com/product/search?q=apple"
+#base_url = "https://dummyjson.com/product/search?q=apple"
+#base_url = "https://dummyjson.com/"
 
-content = "posts/1"
+
+content = ""
 
 url = base_url + content  # API request
 
@@ -13,4 +17,5 @@ print(response.status_code)   # HTTP response
 
 content = response.json()   # JSON data
 
-print(content)
+pprint.pprint(content)
+print(random.random())
