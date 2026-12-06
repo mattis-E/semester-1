@@ -1,5 +1,5 @@
 -- W1
-SELECT membership, COUNT(trip_id), ROUND(AVG(cost), 2) 
+SELECT membership, COUNT(trip_id), ROUND(SUM(cost), 2) 
 FROM members 
 JOIN trips ON trips.member_id = members.member_id 
 GROUP BY members.membership 
